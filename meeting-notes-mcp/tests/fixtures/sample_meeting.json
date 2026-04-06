@@ -1,0 +1,31 @@
+{
+  "title": "Engineering Team Standup",
+  "date": "2026-04-05",
+  "timestamp": "2026-04-05T09:00:00",
+  "duration_minutes": 30,
+  "attendees": [
+    {
+      "name": "Alex Chen",
+      "email": "alex@example.com",
+      "role": "Engineering Manager"
+    },
+    {
+      "name": "Rachel Green",
+      "email": "rachel@example.com",
+      "role": "Senior Developer"
+    },
+    {
+      "name": "Tom Wilson",
+      "email": "tom@example.com",
+      "role": "DevOps Engineer"
+    }
+  ],
+  "tags": ["standup", "engineering", "daily"],
+  "transcript": "Alex: Good morning everyone. Let's start with our daily standup. Rachel, would you like to go first?\n\nRachel: Sure! Yesterday I completed the user profile API endpoints and wrote unit tests. Today I'm working on the frontend integration. No blockers.\n\nAlex: Great progress. Tom?\n\nTom: I finished setting up the CI/CD pipeline for the staging environment. All tests are passing. Today I'm going to work on the production deployment scripts. I do have one blocker - I need access to the production AWS account.\n\nAlex: Okay, I'll get you that access right after this meeting. I'll send you the credentials securely. On my end, I reviewed the pull requests from yesterday and approved three of them. Today I'm meeting with the product team to discuss next sprint's priorities.\n\nRachel: Quick question - are we still planning to deploy to staging today?\n\nAlex: Yes, let's aim for 2 PM. Tom, will the pipeline be ready by then?\n\nTom: Absolutely. Everything should be automated by noon.\n\nAlex: Perfect. Anything else before we wrap up?\n\nRachel: Just a reminder that I'll be out next Monday for a doctor's appointment.\n\nAlex: Thanks for the heads up. I'll note that in the calendar. Alright team, let's have a productive day!",
+  "summary": "Daily standup covering progress on user profile API, CI/CD pipeline setup, and upcoming staging deployment.",
+  "action_items": [
+    "Alex to provide Tom with production AWS access",
+    "Deploy to staging environment at 2 PM",
+    "Alex to meet with product team about next sprint"
+  ]
+}
